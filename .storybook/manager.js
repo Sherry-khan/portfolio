@@ -5,7 +5,7 @@ addons.setConfig({
   theme: {
     ...themes.dark,
     brandImage: './icon.svg',
-    brandTitle: 'Hamish Williams Components',
+    brandTitle: 'Shaharyar Imran  Components',
     brandUrl: 'https://hamishw.com',
   },
 });

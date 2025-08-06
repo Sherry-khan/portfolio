@@ -21,17 +21,17 @@ const ProfileText = ({ visible, titleId }) => (
       <DecoderText text="Hi there" start={visible} delay={500} />
     </Heading>
     <Text className={styles.description} data-visible={visible} size="l" as="p">
-      I’m Hamish, currently I live in Sydney working as a senior product designer at{' '}
-      <Link href="https://www.qwilr.com">Qwilr</Link>. My projects include UX design, UI
-      animations, and icon illustration. Being comfortable with code allows me to rapidly
-      prototype and validate experiences. If you’re interested in the tools and software I
-      use check out my <Link href="/uses">uses page</Link>.
+     Hi, I'm Shahrayar — a professional WordPress designer and developer with over 5 years of experience turning ideas into powerful, high-performing websites.
+
+I specialize in creating custom WordPress solutions that are not only visually stunning but also fast, responsive, and user-friendly. Whether it's building a site from scratch, customizing themes and plugins, or optimizing performance and SEO, I bring a deep understanding of both design principles and development best practices to every project.
+
+Over the years, I’ve had the privilege of working with a wide range of clients — from startups and small businesses to established brands — helping them establish a strong online presence that drives results.
+
+What sets me apart is my commitment to clean code, attention to detail, and a collaborative approach that ensures every project is delivered on time and tailored to meet your unique goals.
+
+Let’s build something great together.
     </Text>
-    <Text className={styles.description} data-visible={visible} size="l" as="p">
-      In my spare time I like to practice Brazilian Jiu Jitsu, play video games, and{' '}
-      <Link href="/projects/volkihar-knight">make mods</Link>. I’m always down for hearing
-      about new projects, so feel free to drop me a line.
-    </Text>
+   
   </Fragment>
 );
 
